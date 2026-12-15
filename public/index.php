@@ -1,6 +1,7 @@
 <?php
 
 require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../app/models/categorie.php';
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
@@ -13,7 +14,7 @@ Flight::register('db', 'PDO', [
 
 function page($vue, $donnees = [], $titre = 'E-commerce') {
 
-    Flight::render('partials/header', [], 'header');
+    Flight::render('partials/header', ['categories' => liste_categories()], 'header');
     Flight::render('partials/footer', [], 'footer');
     Flight::render($vue, $donnees, 'contenu');
     Flight::render('layout', ['titre' => $titre]);
@@ -23,4 +24,5 @@ Flight::route('/', function () {
     page('home', [], 'Accueil');
 });
 
+Flight::set('flight.handle_errors', false);
 Flight::start();

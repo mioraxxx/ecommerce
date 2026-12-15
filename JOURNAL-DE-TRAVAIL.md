@@ -52,9 +52,9 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
-| | | | | | | | | |
+|15/12/2026 |16:20 | 16:34 | Miora RAJAONA | 1 | Creation de `categorie` |`sql/schema.sql`, `data/shop.db` |base | OK |
+|15/12/2026 | 16:40|16:59 |Miora RAJAONA |1 | Ajustement de index avec categorie et affichage dans web |`header.php`, `index.php` | | |
+|15/12/2026 | | | | | | | | |
 
 ---
 
@@ -81,11 +81,7 @@ Aides-moi a faire l'etape 3
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
 > ...
-Pour afficher une fiche produit, il faut déjà :
 
-La fonction page(), avec layout.php, header.php et footer.php (section 2.3 du TD).
-La table produit dans data/shop.db, avec au moins quelques produits (étape 2).
-Un fichier app/models/produit.php chargé par index.php, avec require.
 
 **Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
 
@@ -96,26 +92,35 @@ Un fichier app/models/produit.php chargé par index.php, avec require.
 
 ### Prompt n° 2
 
-- **Date et heure :**
-- **Auteur :**
-- **Outil et modèle :**
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :**15/12/2026 a 16:42
+- **Auteur :**Miora
+- **Outil et modèle :**Claude
+- **Étape concernée :**Etape 3
+- **Objectif visé :**Savoir et comprendre comment faire cette etape
 
 **Prompt envoyé :**
 
 ```text
+Aides moi a ecrire cette fonction : 
+
+function liste_categories(){    
+}
+Fin, comment on recupere dans la base
 ```
 
 **Réponse de l'IA (résumé) :**
 
+il faut recuperer la connexion
+recuperer les reponses
+renvoyer la reponse
 > ...
 
-**Utilisation de la réponse :**
+
+**Utilisation de la réponse :** `utilisee telle qu'elle`
 
 - **Modifications faites par l'étudiant et raison :**
-- **Vérification :**
-- **Fichier(s) et commit concernés :**
+- **Vérification :**test dans le navigateur
+- **Fichier(s) et commit concernés :**categorie.php, index.php, header.php
 - **Explication personnelle :**
 
 *(ajouter autant de blocs que nécessaire)*
